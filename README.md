@@ -221,6 +221,7 @@ Each folder corresponds to a LeetCode problem and contains:
 | [0069-sqrtx](https://github.com/rakesh2OO5/DSA/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/rakesh2OO5/DSA/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/rakesh2OO5/DSA/tree/master/0231-power-of-two) |
+| [0263-ugly-number](https://github.com/rakesh2OO5/DSA/tree/master/0263-ugly-number) |
 | [0326-power-of-three](https://github.com/rakesh2OO5/DSA/tree/master/0326-power-of-three) |
 | [0412-fizz-buzz](https://github.com/rakesh2OO5/DSA/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rakesh2OO5/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
