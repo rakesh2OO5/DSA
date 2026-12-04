@@ -48,6 +48,7 @@ Each folder corresponds to a LeetCode problem and contains:
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rakesh2OO5/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rakesh2OO5/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/rakesh2OO5/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0139-word-break](https://github.com/rakesh2OO5/DSA/tree/master/0139-word-break) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/rakesh2OO5/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/rakesh2OO5/DSA/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/rakesh2OO5/DSA/tree/master/0179-largest-number) |
@@ -177,6 +178,7 @@ Each folder corresponds to a LeetCode problem and contains:
 | [0053-maximum-subarray](https://github.com/rakesh2OO5/DSA/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rakesh2OO5/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rakesh2OO5/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0139-word-break](https://github.com/rakesh2OO5/DSA/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/rakesh2OO5/DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/rakesh2OO5/DSA/tree/master/0213-house-robber-ii) |
 | [0338-counting-bits](https://github.com/rakesh2OO5/DSA/tree/master/0338-counting-bits) |
@@ -367,6 +369,7 @@ Each folder corresponds to a LeetCode problem and contains:
 | [0020-valid-parentheses](https://github.com/rakesh2OO5/DSA/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/rakesh2OO5/DSA/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/rakesh2OO5/DSA/tree/master/0125-valid-palindrome) |
+| [0139-word-break](https://github.com/rakesh2OO5/DSA/tree/master/0139-word-break) |
 | [0179-largest-number](https://github.com/rakesh2OO5/DSA/tree/master/0179-largest-number) |
 | [0242-valid-anagram](https://github.com/rakesh2OO5/DSA/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/rakesh2OO5/DSA/tree/master/0387-first-unique-character-in-a-string) |
@@ -458,6 +461,7 @@ Each folder corresponds to a LeetCode problem and contains:
 ## Memoization
 |  |
 | ------- |
+| [0139-word-break](https://github.com/rakesh2OO5/DSA/tree/master/0139-word-break) |
 | [0509-fibonacci-number](https://github.com/rakesh2OO5/DSA/tree/master/0509-fibonacci-number) |
 ## Hash Table
 |  |
@@ -468,6 +472,7 @@ Each folder corresponds to a LeetCode problem and contains:
 | [0013-roman-to-integer](https://github.com/rakesh2OO5/DSA/tree/master/0013-roman-to-integer) |
 | [0041-first-missing-positive](https://github.com/rakesh2OO5/DSA/tree/master/0041-first-missing-positive) |
 | [0128-longest-consecutive-sequence](https://github.com/rakesh2OO5/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0139-word-break](https://github.com/rakesh2OO5/DSA/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/rakesh2OO5/DSA/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/rakesh2OO5/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/rakesh2OO5/DSA/tree/master/0217-contains-duplicate) |
@@ -899,6 +904,7 @@ Each folder corresponds to a LeetCode problem and contains:
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/rakesh2OO5/DSA/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/rakesh2OO5/DSA/tree/master/0139-word-break) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -911,4 +917,8 @@ Each folder corresponds to a LeetCode problem and contains:
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/rakesh2OO5/DSA/tree/master/0069-sqrtx) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/rakesh2OO5/DSA/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
