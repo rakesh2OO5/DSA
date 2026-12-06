@@ -1,18 +1,22 @@
 class Solution {
 public:
     bool isPalindrome(string s) {
-        string refined = "";
-        for(char c:s){
-            char ch = tolower(c);
-            if(isalnum(ch)) refined+=ch;
-        }
-        int low = 0;
-        int high = refined.size()-1;
-        while(low<high){
-            if(refined[low]!=refined[high])
-                return false;
-            low++;
-            high--;
+        int start=0;
+        int end=s.size()-1;
+        while(start<=end){
+            if(!isalnum(s[start])){
+                start++; 
+                continue;
+            }
+            if(!isalnum(s[end])){
+                end--;
+                continue;
+            }
+            if(tolower(s[start])!=tolower(s[end])) return false;
+            else {
+                start++;
+                end--;
+            }
         }
         return true;
     }
