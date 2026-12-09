@@ -36,6 +36,7 @@ Each folder corresponds to a LeetCode problem and contains:
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/rakesh2OO5/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/rakesh2OO5/DSA/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/rakesh2OO5/DSA/tree/master/0041-first-missing-positive) |
+| [0042-trapping-rain-water](https://github.com/rakesh2OO5/DSA/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/rakesh2OO5/DSA/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/rakesh2OO5/DSA/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/rakesh2OO5/DSA/tree/master/0066-plus-one) |
@@ -176,6 +177,7 @@ Each folder corresponds to a LeetCode problem and contains:
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/rakesh2OO5/DSA/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/rakesh2OO5/DSA/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rakesh2OO5/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rakesh2OO5/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -294,6 +296,7 @@ Each folder corresponds to a LeetCode problem and contains:
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rakesh2OO5/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/rakesh2OO5/DSA/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/rakesh2OO5/DSA/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/rakesh2OO5/DSA/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/rakesh2OO5/DSA/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/rakesh2OO5/DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/rakesh2OO5/DSA/tree/master/0088-merge-sorted-array) |
@@ -660,6 +663,7 @@ Each folder corresponds to a LeetCode problem and contains:
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/rakesh2OO5/DSA/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/rakesh2OO5/DSA/tree/master/0042-trapping-rain-water) |
 | [0144-binary-tree-preorder-traversal](https://github.com/rakesh2OO5/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0225-implement-stack-using-queues](https://github.com/rakesh2OO5/DSA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/rakesh2OO5/DSA/tree/master/0232-implement-queue-using-stacks) |
@@ -888,6 +892,7 @@ Each folder corresponds to a LeetCode problem and contains:
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/rakesh2OO5/DSA/tree/master/0042-trapping-rain-water) |
 | [0654-maximum-binary-tree](https://github.com/rakesh2OO5/DSA/tree/master/0654-maximum-binary-tree) |
 ## Cartesian Tree
 |  |
