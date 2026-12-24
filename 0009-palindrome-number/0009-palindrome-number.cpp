@@ -1,16 +1,18 @@
 class Solution {
 public:
     bool isPalindrome(int x) {
-        long long originalNumber = x;
-        long long reverseNumber = 0;
-        while(x>0){
-            long long digit = x % 10;
-            reverseNumber =( reverseNumber * 10 ) + digit ;
+        // Negative numbers and numbers ending in 0 (except 0 itself) are not palindromes
+        if (x < 0 || (x % 10 == 0 && x != 0)) {
+            return false;
+        }
+
+        int reversedHalf = 0;
+        while (x > reversedHalf) {
+            reversedHalf = reversedHalf * 10 + x % 10;
             x /= 10;
         }
-        if(originalNumber == reverseNumber) 
-            return true;
-        else
-            return false;
+
+        // Check for even-length (x == reversedHalf) and odd-length (x == reversedHalf / 10)
+        return x == reversedHalf || x == reversedHalf / 10;
     }
 };
