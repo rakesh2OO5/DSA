@@ -212,6 +212,7 @@ Each folder corresponds to a LeetCode problem and contains:
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/rakesh2OO5/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/rakesh2OO5/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/rakesh2OO5/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/rakesh2OO5/DSA/tree/master/0278-first-bad-version) |
 | [0540-single-element-in-a-sorted-array](https://github.com/rakesh2OO5/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0633-sum-of-square-numbers](https://github.com/rakesh2OO5/DSA/tree/master/0633-sum-of-square-numbers) |
 | [0704-binary-search](https://github.com/rakesh2OO5/DSA/tree/master/0704-binary-search) |
@@ -969,4 +970,8 @@ Each folder corresponds to a LeetCode problem and contains:
 |  |
 | ------- |
 | [0139-word-break](https://github.com/rakesh2OO5/DSA/tree/master/0139-word-break) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/rakesh2OO5/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
